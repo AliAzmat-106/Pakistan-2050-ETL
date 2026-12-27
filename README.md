@@ -17,4 +17,26 @@ These are scenarios, not forecasts.
 
 How to run:
 
-To view the dashboard, clone or download this repo, open the folder in VS Code, and right-click site/index.html and choose Open with Live Server. No Python is needed, since the processed data is already included in site/data.json. If you want to rebuild the data from the World Bank API, install the requirements with pip install requests pandas pydantic matplotlib, then run python etl.py followed by python export_json.py.
+# Pakistan 2050: ETL + EDA
+
+World Bank API -> Pydantic validation -> pandas cleaning -> CSV/SQLite -> EDA
+
+To view the dashboard, clone or download this repo, open the folder in VS Code, and right-click site/index.html and choose Open with Live Server.
+No Python is needed, since the processed data is already included in site/data.json. If you want to rebuild the data from the World Bank API, install the requirements with pip install requests pandas pydantic matplotlib, then run python etl.py followed by python export_json.py.
+## Run
+1. pip install -r requirements.txt
+2. copy .env.example to .env
+3. python etl.py
+4. python eda.py
+5. python export_json.py
+
+## Findings
+- Latest GDP (2025): $409B
+- Real GDP growth was below population growth in 4 of 26 years
+- PPP GDP is 4.11x nominal
+- $6T by 2050 needs 11.3% yearly growth; since 2000 it was 5.8%
+- 2050 scenarios: $1.38T, $2.22T, $4.43T
+
+![GDP vs population](plots/1.png)
+![Growth](plots/2.png)
+![Scenarios](plots/7.png)
