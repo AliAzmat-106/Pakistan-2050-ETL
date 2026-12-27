@@ -37,6 +37,4 @@ No Python is needed, since the processed data is already included in site/data.j
 - $6T by 2050 needs 11.3% yearly growth; since 2000 it was 5.8%
 - 2050 scenarios: $1.38T, $2.22T, $4.43T
 
-![GDP vs population](plots/1.png)
-![Growth](plots/2.png)
-![Scenarios](plots/7.png)
+I did all run server in my pc
